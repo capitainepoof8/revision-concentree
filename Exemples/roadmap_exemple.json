@@ -1,0 +1,79 @@
+{
+  "matiere": "Comptabilité générale",
+  "duree_totale_min": 139,
+  "pause_entre_sections_min": 5,
+  "sections": [
+    {
+      "ordre": 1,
+      "titre": "Les principes comptables",
+      "document": "cours_compta.pdf",
+      "pages": [1, 12],
+      "difficulte": "facile",
+      "duree_revision_min": 15,
+      "duree_precis_min": 5,
+      "objectifs": [
+        "Définir l'objet de la comptabilité générale",
+        "Citer les principes comptables fondamentaux (prudence, continuité d'exploitation, indépendance des exercices)"
+      ],
+      "consigne_precis": "Sans regarder le cours, écrivez en 5 à 8 lignes les principes comptables fondamentaux et donnez un exemple concret pour chacun."
+    },
+    {
+      "ordre": 2,
+      "titre": "Le bilan",
+      "document": "cours_compta.pdf",
+      "pages": [13, 30],
+      "difficulte": "moyenne",
+      "duree_revision_min": 20,
+      "duree_precis_min": 6,
+      "objectifs": [
+        "Distinguer l'actif et le passif",
+        "Expliquer l'équilibre du bilan",
+        "Classer des éléments en actif immobilisé, actif circulant, capitaux propres et dettes"
+      ],
+      "consigne_precis": "Dessinez de mémoire un bilan simplifié avec ses quatre grandes masses, puis expliquez en deux phrases pourquoi actif = passif."
+    },
+    {
+      "ordre": 3,
+      "titre": "Schéma du bilan",
+      "document": "schema_bilan.png",
+      "pages": [1],
+      "difficulte": "facile",
+      "duree_revision_min": 15,
+      "duree_precis_min": 5,
+      "objectifs": [
+        "Mémoriser la structure visuelle du bilan",
+        "Repérer où se placent les principaux comptes"
+      ],
+      "consigne_precis": "Refaites le schéma du bilan de mémoire en plaçant au moins huit comptes au bon endroit."
+    },
+    {
+      "ordre": 4,
+      "titre": "Le compte de résultat",
+      "document": "cours_compta.pdf",
+      "pages": [31, 48],
+      "difficulte": "difficile",
+      "duree_revision_min": 25,
+      "duree_precis_min": 8,
+      "objectifs": [
+        "Distinguer charges et produits",
+        "Calculer le résultat d'exploitation, financier et exceptionnel",
+        "Comprendre le lien entre résultat et bilan"
+      ],
+      "consigne_precis": "Résumez les trois niveaux de résultat avec une formule pour chacun, puis expliquez comment le résultat net apparaît dans le bilan."
+    },
+    {
+      "ordre": 5,
+      "titre": "Lexique comptable",
+      "document": "lexique_compta.txt",
+      "pages": [1],
+      "difficulte": "moyenne",
+      "duree_revision_min": 15,
+      "duree_precis_min": 5,
+      "objectifs": [
+        "Retenir le vocabulaire essentiel de la comptabilité",
+        "Savoir employer les termes à bon escient"
+      ],
+      "consigne_precis": "Choisissez dix termes du lexique et définissez-les avec vos propres mots, sans relire le texte."
+    }
+  ]
+}

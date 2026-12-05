@@ -1,0 +1,17 @@
+build/
+*.xcodeproj/xcuserdata/
+.venv-yolo/
+DerivedData/
+
+# Fichiers de travail de l'orchestrateur MultipleView
+.multipleview/
+
+# Projet Xcode généré par XcodeGen (recréer avec : xcodegen generate)
+RevisionConcentree.xcodeproj/
+
+# Modèle Core ML (lourd, à générer avec Scripts/exporter_modele_yolo.sh)
+RevisionConcentree/ModelesML/*.mlpackage
+RevisionConcentree/ModelesML/*.mlmodel
+
+# macOS
+.DS_Store

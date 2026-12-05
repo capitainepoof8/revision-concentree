@@ -1,0 +1,22 @@
+LEXIQUE DE COMPTABILITÉ GÉNÉRALE
+
+Actif : ensemble des biens et des créances que possède l'entreprise.
+Passif : ensemble des ressources et des dettes de l'entreprise (capitaux propres et dettes).
+Bilan : photographie du patrimoine de l'entreprise à une date donnée (actif et passif).
+Compte de résultat : tableau des charges et des produits d'un exercice, qui dégage le résultat.
+Charge : consommation de ressources par l'entreprise pendant l'exercice (achats, salaires, loyers).
+Produit : ressource gagnée par l'entreprise pendant l'exercice (ventes, intérêts reçus).
+Résultat : différence entre les produits et les charges ; bénéfice si positif, perte si négatif.
+Capitaux propres : ressources apportées par les associés ou laissées dans l'entreprise (capital, réserves, résultat).
+Immobilisation : bien durable destiné à rester dans l'entreprise (matériel, bâtiment, brevet).
+Amortissement : constatation de la perte de valeur d'une immobilisation au fil du temps.
+Provision : charge future probable dont le montant est estimé et enregistré dès maintenant.
+Créance : somme qu'un tiers, comme un client, doit à l'entreprise.
+Dette : somme que l'entreprise doit à un tiers, comme un fournisseur ou une banque.
+Débit : colonne de gauche d'un compte ; il enregistre les emplois.
+Crédit : colonne de droite d'un compte ; il enregistre les ressources.
+Journal : livre où les opérations sont enregistrées jour après jour, dans l'ordre chronologique.
+Grand livre : ensemble des comptes où les écritures du journal sont reclassées par compte.
+Balance : liste de tous les comptes avec leurs totaux, qui vérifie l'égalité des débits et des crédits.
+Exercice comptable : période de douze mois au terme de laquelle l'entreprise établit ses comptes annuels.
+Partie double : principe selon lequel chaque opération est enregistrée au débit d'un compte et au crédit d'un autre.

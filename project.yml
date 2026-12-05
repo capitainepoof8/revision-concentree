@@ -1,0 +1,62 @@
+name: RevisionConcentree
+
+options:
+  bundleIdPrefix: com.revisionconcentree
+  deploymentTarget:
+    macOS: '14.0'
+  createIntermediateGroups: true
+
+settings:
+  base:
+    SWIFT_VERSION: '5.0'
+    MACOSX_DEPLOYMENT_TARGET: '14.0'
+
+targets:
+  RevisionConcentree:
+    type: application
+    platform: macOS
+    sources:
+      - RevisionConcentree
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.revisionconcentree.RevisionConcentree
+        PRODUCT_NAME: RevisionConcentree
+        INFOPLIST_FILE: RevisionConcentree/Ressources/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGN_ENTITLEMENTS: RevisionConcentree/Ressources/RevisionConcentree.entitlements
+        CODE_SIGN_IDENTITY: '-'
+        CODE_SIGN_STYLE: Manual
+        DEVELOPMENT_TEAM: ''
+        ENABLE_HARDENED_RUNTIME: YES
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        COMBINE_HIDPI_IMAGES: YES
+
+  RevisionConcentreeTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - RevisionConcentreeTests
+    dependencies:
+      - target: RevisionConcentree
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: com.revisionconcentree.RevisionConcentreeTests
+        CODE_SIGN_IDENTITY: '-'
+        TEST_HOST: '$(BUILT_PRODUCTS_DIR)/RevisionConcentree.app/Contents/MacOS/RevisionConcentree'
+        BUNDLE_LOADER: '$(TEST_HOST)'
+
+schemes:
+  RevisionConcentree:
+    build:
+      targets:
+        RevisionConcentree: all
+        RevisionConcentreeTests: [test]
+    test:
+      targets:
+        - RevisionConcentreeTests
+    run:
+      config: Debug
